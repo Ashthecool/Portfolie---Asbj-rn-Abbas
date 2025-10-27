@@ -1,0 +1,134 @@
+body {
+    padding: 0;
+    margin: 0;
+    gap:0;
+    overflow: hidden;
+}
+
+#Main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+}
+
+#Main .left {
+    background-color: rgb(177, 77, 31);
+}
+
+#Main .right {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    height: 100%; /* match parent row height */
+}
+
+#Main .right_top,
+#Main .right_bottom {
+    width: 100%;
+    height: 100%;
+}
+
+#Main .right_top {
+    background-color: darkslategray;
+}
+
+#Main .right_bottom {
+    background-image: url('rain.gif');
+    background-size: cover;
+    background-position: center;
+}
+
+.icon-bar {
+  width: 100%;
+  background-color: #555;
+  overflow: auto;
+}
+
+.icon-bar a {
+  float: left;
+  width: 20%;
+  text-align: center;
+  padding: 12px 0;
+  transition: all 0.3s ease;
+  color: white;
+  font-size: 36px;
+}
+
+.icon-bar a:hover {
+  background-color: #000;
+}
+
+.active {
+  background-color: #04AA6D;
+}
+
+.focus {
+    display: none hidden;
+}
+
+.show {
+    display: block;
+}
+
+#Steam {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #00013f36;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;   
+    grid: 1fr / 1fr;
+}
+
+#Programming {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;
+    background-color: aliceblue;
+}
+
+#Programming .Pr-Header {
+    font-size: xx-large;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+#Programming .Pr-Content {
+    font-size: large;
+    line-height: 1.6;
+    text-align: center;
+}
+#Programming .Pr-Footer {
+    margin-top: 20px;
+    font-size: medium;
+    text-align: center;
+    color: gray;
+}
+
+#Education {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    width: 100%;
+    height: 100%;
+    display: block;
+    background-color: #ffb81f6e;
+    text-align: center;
+}
+
+#GitHub {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;   
+    grid: 1fr / 1fr;
+    background-color:lightgrey;
+}

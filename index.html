@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asbjørn's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.4.1/lib/p5.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="icon-bar">
+        <a onclick="changePage('Main')" title="Home, Music, About Me"><i class="fa fa-address-book"></i></a> 
+        <a onclick="changePage('Steam')" title="Steam Games I Got"><i class="fa fa-steam-square"></i></a> 
+        <a onclick="changePage('Programming')" title="Programming Experience"><i class="fa fa-desktop"></i></a> 
+        <a onclick="changePage('Education')" title="What Study I'm Trying to go to"><i class="fa fa-graduation-cap"></i></a>
+        <a onclick="changePage('GitHub')" title="GitHub Page"><i class="fa fa-github-square"></i></a> 
+    </div>
+        <div class="Page" id="Main">
+            <div class="left">
+                <img src="pfp.jpg" alt="Description of image" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9; filter: blur(5px);">
+            </div>
+
+            <div class="right">
+                <div class="right_top" style="padding: 50px;">
+                    <h1 style="text-align: center; color: white;">ABOUT ME</h1>
+                    <p style="text-align: center; color: white;">Hello! I am Asbjørn Abbas, you can call me Ash. I love coding, playing piano and exploring AI technologies. As I believe that AI is the future.</p>
+                    <br>
+                    <p style="text-align: center; color: white;">A fun thing about me, is that I am pretty tall, over 195 cm! But I am also pretty slim, but not shady. <i>Wink, wink. Nudge, Nudge.</i> 😉</p>
+                    <br>
+                    <p style="text-align: center; color: white;">I am 18 years old, and I am the tallest and oldest child in my entire family.</p>
+                    <br><br><br><br>
+                    <h1 style="text-align: center; color: white; font-size: xxx-large; text-shadow: 2px 2px 5px black;">Mit Navn er Asbjørn Abbas!</h1>
+                </div>
+
+                <div class="right_bottom" style="padding: 20px;">
+                    <h1 style="text-align: center; color: black;">SECTIONS</h1>
+                    <p style="text-align: center; color: black;">Check some of my favorite music! <b>Mine!</b> Here are some of the music I like.</p>
+                    <p3><i>Heavy, California - By Jungle</i></p3>
+                    <audio controls style="width: 100%; text-align: center;" title="Heavy, California - By Jungle">
+                        <source src="./Heavy-california.mp3" type="audio/mp3">
+                    </audio>
+                    <br>
+                    <p3><i>Must Be Love - YUNG BAE</i></p3>
+                    <audio controls style="width: 100%; text-align: center;" title="Must Be Love - YUNG BAE">
+                        <source src="./Must-be-love.mp3" type="audio/mp3">
+                    </audio>
+                    <br>
+                    <p3><i>I Lied To You - Miles Caton - Sinners Movie</i></p3>
+                        <audio controls style="width: 100%; text-align: center;" title="I Lied To You - Miles Caton - Sinners Movie">
+                        <source src="./I-lied-to-you.mp3" type="audio/mp3">
+                    </audio>
+                    <br>
+                    <p3><i>Chamber of Reflection - Your Anxiety Buddy</i></p3>
+                    <audio controls style="width: 100%; text-align: center;" title="Chamber of Reflection - Your Anxiety Buddy">
+                        <source src="./Chamber-of-Reflection.mp3" type="audio/mp3">
+                    </audio>
+                </div>
+            </div>
+        </div>
+
+
+    <div class="Page" id="Steam">
+
+        <h1 style="font-size: xxx-large;"><i class="fa fa-steam-square"></i> Steam Games</h1>
+        <p>Here are some of the games I own on Steam:</p>
+        <ul style="list-style-type: none; place-items: center;" id="Gamelist">
+            <li onmouseover="this.style.color='#000080'; this.style.textShadow='1px 1px 2px black'" onmouseout="this.style.color='black'; this.style.textShadow='none'" style="font-size: xx-large;"><a href="https://store.steampowered.com/app/1621690/Core_Keeper/" style="color: black;">Core Keeper</a></li>
+            <img src="corekeeper.jpg" alt="Core Keeper" style="width: 100%; max-width: 300px; height: auto; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); margin-bottom: 20px; justify-content: center; align-items: center; display: block;">
+            <li onmouseover="this.style.color='#000080'; this.style.textShadow='1px 1px 2px black'" onmouseout="this.style.color='black'; this.style.textShadow='none'" style="font-size: xx-large;"><a href="https://store.steampowered.com/app/1135230/Ember_Knights/" style="color: black;">Ember Knights</a></li>
+            <img src="ember-knights.jpg" alt="Ember Knights" style="width: 100%; max-width: 300px; height: auto; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); margin-bottom: 20px; justify-content: center; align-items: center; display: block;">
+            <li onmouseover="this.style.color='#000080'; this.style.textShadow='1px 1px 2px black'" onmouseout="this.style.color='black'; this.style.textShadow='none'" style="font-size: xx-large;"><a href="https://store.steampowered.com/app/1057090/Ori_and_the_Will_of_the_Wisps/" style="color: black;">Ori and the Will of the Wisps</a></li>
+            <img src="ori.jpg" alt="Ori and the Will of the Wisps" style="width: 100%; max-width: 300px; height: auto; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); margin-bottom: 20px; justify-content: center; align-items: center; display: block;">
+            <li onmouseover="this.style.color='#000080'; this.style.textShadow='1px 1px 2px black'" onmouseout="this.style.color='black'; this.style.textShadow='none'" style="font-size: xx-large;"><a href="https://store.steampowered.com/app/3527290/PEAK/" style="color: black;">PEAK</a></li>
+            <img src="peak.jpg" alt="PEAK" style="width: 100%; max-width: 300px; height: auto; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); margin-bottom: 20px; justify-content: center; align-items: center; display: block;">
+        </ul>
+    </div>
+    <div class="Page" id="Programming">
+        <div class="Pr-Header">
+            <h1><i class="fa fa-desktop"></i> Programming Experiences</h1>
+        </div>
+        <div class="Pr-Content">
+            <p>I have some experience in various programming languages and technologies.
+                <br>I have been learning Python in my freetime and have created several small projects, including a web scraper and a simple game using <b>Python Arcade</b>.
+            </p>
+            <br>
+            <p>In addition to Python, I have also been using HTML and JavaScript before. I have been at Unity, learning from them, my teacher in Python works with Unity.</p>
+            <br>
+            <h1><i class="fa fa-star-o"></i> 4 Year Python Experience <i class="fa fa-star-o"></i></h1>
+            <h1><i class="fa fa-star-o"></i> 2 Year Unity Experience <i class="fa fa-star-o"></i></h1>
+            <h1><i class="fa fa-line-chart"></i> 1 Year HTML/CSS Experience <i class="fa fa-line-chart"></i></h1>
+        </div>
+        <div class="Pr-Footer">
+            <p>Part of my learning journey includes collaborating with others and participating in coding communities.</p>
+        </div>
+    </div>
+    <div class="Page" id="Education">
+        <h1><i class="fa fa-graduation-cap"></i> Education</h1>
+        <p>I am currently studying computer science and programming at NEXT <i class="fa fa-caret-square-o-right"></i> - Københavns Mediegymnasium. <br><br><br><b>I am currently a student in year 2.</b><br><br><b>My Class is named " 2T ".</b></p>
+
+    </div>
+    <div class="Page" id="Education" style="background-color: white;"><img src="NEXT.jpg" alt="NEXT" style="width: 100%; max-width: 900px; height: auto; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); margin-bottom: 20px; justify-content: center; align-items: center; display: block; margin-left: auto; margin-right: auto;"></div>
+    <div class="Page" id="GitHub">
+        <h1 style="font-size: xxx-large;"><i class="fa fa-github-square"></i> GitHub</h1>
+        <p>You can check out my GitHub page for some of my projects and code samples:</p>
+        <p><a href="https://github.com/Ashthecoolest" style="font-size: xx-large; color: black;" onmouseover="this.style.color='#000080'; this.style.textShadow='1px 1px 2px black'" onmouseout="this.style.color='black'; this.style.textShadow='none'">GitHub Profile</a></p>
+        <br><p>Don't think about why my profile is a vacuum cleaner, it just is. Okay? <i class="fa fa-address-book"></i></p>
+    </div>
+</body>
+</html>
